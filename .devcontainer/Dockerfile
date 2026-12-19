@@ -3,7 +3,7 @@
 # Note: This Dockerfile is based on Microsoft VS Code dev container templates.
 #       See https://github.com/microsoft/devcontainers for the originals.
 
-FROM docker.io/emscripten/emsdk:6.0.13
+FROM docker.io/emscripten/emsdk:7.0.5
 
 # Avoid warnings by switching to noninteractive
 ENV DEBIAN_FRONTEND=noninteractive
